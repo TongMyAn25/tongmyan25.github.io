@@ -1,51 +1,163 @@
+
 export const en = {
   placeholder: 'To be added',
-  nav: { about: 'About', skills: 'Skills', projects: 'Projects', education: 'Education', experience: 'Experience', interests: 'Interests', contact: 'Contact' },
+
+  nav: {
+    about: 'About',
+    skills: 'Skills',
+    projects: 'Projects',
+    education: 'Education',
+    experience: 'Experience',
+    interests: 'Interests',
+    contact: 'Contact',
+  },
+
   hero: {
     role: 'Information Technology student · National Economics University, Hanoi',
     headline: 'Learning to build useful systems.',
     intro: 'I am a third-year IT student looking for a General IT internship. I am exploring software development, data and databases, business technology and ERP, and systems analysis, and I want to learn through real work.',
-    viewProjects: 'View projects', contact: 'Get in touch', cvSoon: 'CV — coming soon',
+    viewProjects: 'View projects',
+    contact: 'Get in touch',
+    cvSoon: 'CV — coming soon',
     portraitAlt: 'Portrait of Tong My An',
-    facts: { university: 'University', major: 'Major', year: 'Academic year', location: 'Location', objective: 'Objective' },
-  },
-  about: { title: 'About me', body: [
-    'I am a third-year Information Technology student at National Economics University (NEU) in Hanoi, Vietnam. My interests include software development, data and databases, business technology and ERP, and systems analysis.',
-    'I am looking for an IT internship where I can apply what I have learned, gain practical experience and develop my professional skills. My experience so far comes from university projects and English tutoring.',
-  ] },
-  skills: { title: 'Technical skills', intro: 'Technologies I have used in my academic project.',
-    groups: { languages: 'Programming languages', frameworks: 'Frameworks and libraries', databases: 'Databases', web: 'Web technologies' } },
-  projects: { title: 'Selected academic projects', intro: 'A group project from my university coursework.',
-    open: 'Read more', back: 'All projects', academic: 'Academic project', group: 'Group project',
-    labels: { overview: 'Project overview', features: 'Project functionality (whole team)', contributions: 'My contributions',
-      contribIntro: 'My part of the group project, mainly on the database side.',
-      stack: 'Technologies', links: 'Links', repo: 'Source code', demo: 'Live demo', status: 'Status', type: 'Type' },
-    notFound: 'Project not found.',
-    items: {
-      'neu-store': { title: 'NEU STORE', type: 'Academic web development project',
-        summary: 'An academic e-commerce web application simulating an official online store for National Economics University products.',
-        overview: 'NEU STORE is an academic e-commerce web application developed by a team to simulate an official online store for National Economics University products, including uniforms, textbooks and commemorative souvenirs.',
-        features: ['User registration, login and profile management.', 'Product browsing, searching, filtering and product details.', 'Shopping cart management.', 'Order placement and order history.', 'Order cancellation under applicable conditions.', 'Admin management of products, categories, customers and orders.', 'Inventory and order-status management.'],
-        contributions: ['Took part in database analysis and design with team members, helping to identify entities, attributes and relationships.', 'Contributed to the design of database tables, including primary keys and foreign key relationships.', 'Used SQL and SQLAlchemy to implement database-related operations in the application.', 'Worked with the team on the database structure of the e-commerce system.'] },
+    facts: {
+      university: 'University',
+      major: 'Major',
+      year: 'Academic year',
+      location: 'Location',
+      objective: 'Objective',
     },
   },
-  education: { title: 'Education', degree: 'Information Technology (third-year student)', school: 'National Economics University (NEU), Hanoi, Vietnam' },
-  experience: { title: 'Experience', items: { tutoring: { role: 'English tutoring', text: 'I have experience tutoring English.' } } },
-  interests: { title: 'Career interests', intro: 'Areas I want to explore through an internship.', items: [
-    { title: 'Software development', text: 'Building web applications, as in NEU STORE.' },
-    { title: 'Data and database', text: 'Designing and querying structured data.' },
-    { title: 'Business technology and ERP', text: 'How software supports business processes.' },
-    { title: 'Systems analysis', text: 'Understanding requirements and designing systems.' },
-  ] },
-  contact: { title: 'Contact', intro: 'I am open to General IT internship opportunities.', email: 'Email', linkedin: 'LinkedIn', github: 'GitHub' },
- cv: {
-  title: 'Curriculum Vitae',
-  en: 'English CV',
-  vi: 'Vietnamese CV',
-  soon: 'Coming soon',
-  view: 'View CV',
-  download: 'Download CV',
-},
-  footer: { note: 'Built with React and TypeScript.' },
-}
-export type Dict = typeof en
+
+  about: {
+    title: 'About me',
+    body: [
+      'I am a third-year Information Technology student at National Economics University (NEU) in Hanoi, Vietnam. My interests include software development, data and databases, business technology and ERP, and systems analysis.',
+      'I am looking for an IT internship where I can apply what I have learned, gain practical experience and develop my professional skills. My experience so far comes from university projects and English tutoring.',
+    ],
+  },
+
+  skills: {
+    title: 'Technical skills',
+    intro: 'Technologies I have used in my academic project.',
+    groups: {
+      languages: 'Programming languages',
+      frameworks: 'Frameworks and libraries',
+      databases: 'Databases',
+      web: 'Web technologies',
+    },
+  },
+
+  projects: {
+    title: 'Selected academic projects',
+    intro: 'A group project from my university coursework.',
+    open: 'Read more',
+    back: 'All projects',
+    academic: 'Academic project',
+    group: 'Group project',
+
+    labels: {
+      overview: 'Project overview',
+      features: 'Project functionality (whole team)',
+      contributions: 'My contributions',
+      contribIntro: 'My part of the group project, mainly on the database side.',
+      stack: 'Technologies',
+      links: 'Links',
+      repo: 'Source code',
+      demo: 'Live demo',
+      status: 'Status',
+      type: 'Type',
+    },
+
+    notFound: 'Project not found.',
+
+    items: {
+      'neu-store': {
+        title: 'NEU STORE',
+        type: 'Academic web development project',
+        summary: 'An academic e-commerce web application simulating an official online store for National Economics University products.',
+        overview: 'NEU STORE is an academic e-commerce web application developed by a team to simulate an official online store for National Economics University products, including uniforms, textbooks and commemorative souvenirs.',
+
+        features: [
+          'User registration, login and profile management.',
+          'Product browsing, searching, filtering and product details.',
+          'Shopping cart management.',
+          'Order placement and order history.',
+          'Order cancellation under applicable conditions.',
+          'Admin management of products, categories, customers and orders.',
+          'Inventory and order-status management.',
+        ],
+
+        contributions: [
+          'Took part in database analysis and design with team members, helping to identify entities, attributes and relationships.',
+          'Contributed to the design of database tables, including primary keys and foreign key relationships.',
+          'Used SQL and SQLAlchemy to implement database-related operations in the application.',
+          'Worked with the team on the database structure of the e-commerce system.',
+          'Directly presented assigned sections of the project to lecturers, explaining relevant system features and implementation details.',
+        ],
+      },
+    },
+  },
+
+  education: {
+    title: 'Education',
+    degree: 'Information Technology (third-year student)',
+    school: 'National Economics University (NEU), Hanoi, Vietnam',
+  },
+
+  experience: {
+    title: 'Experience',
+    items: {
+      tutoring: {
+        role: 'Private Tutor',
+        text: 'Provided private tutoring in English and Mathematics, including teaching Mathematics in English. Helped students understand mathematical concepts and subject-specific vocabulary.',
+      },
+    },
+  },
+
+  interests: {
+    title: 'Career interests',
+    intro: 'Areas I want to explore through an internship.',
+    items: [
+      {
+        title: 'Software development',
+        text: 'Building web applications, as in NEU STORE.',
+      },
+      {
+        title: 'Data and database',
+        text: 'Designing and querying structured data.',
+      },
+      {
+        title: 'Business technology and ERP',
+        text: 'How software supports business processes.',
+      },
+      {
+        title: 'Systems analysis',
+        text: 'Understanding requirements and designing systems.',
+      },
+    ],
+  },
+
+  contact: {
+    title: 'Contact',
+    intro: 'I am open to General IT internship opportunities.',
+    email: 'Email',
+    linkedin: 'LinkedIn',
+    github: 'GitHub',
+  },
+
+  cv: {
+    title: 'Curriculum Vitae',
+    en: 'English CV',
+    vi: 'Vietnamese CV',
+    soon: 'Coming soon',
+    view: 'View CV',
+    download: 'Download CV',
+  },
+
+  footer: {
+    note: 'Built with React and TypeScript.',
+  },
+};
+
+export type Dict = typeof en;
