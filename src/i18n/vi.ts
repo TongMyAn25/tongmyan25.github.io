@@ -108,14 +108,14 @@ export const vi: Dict = {
   },
 
   experience: {
-    title: 'Kinh nghiệm',
-    items: {
-      tutoring: {
-        role: 'Gia sư tiếng Anh và Toán',
-        text: 'Có kinh nghiệm dạy kèm tiếng Anh và Toán, bao gồm giảng dạy Toán bằng tiếng Anh. Hỗ trợ học sinh hiểu các khái niệm toán học và từ vựng chuyên môn bằng tiếng Anh.',
-      },
-    },
-  },
+  title: 'Kinh nghiệm',
+  items: {
+    tutoring: {
+      role: 'Gia sư tiếng Anh và Toán',
+      text: 'Có kinh nghiệm dạy kèm tiếng Anh và Toán cho học sinh tiểu học và THCS bằng cả tiếng Việt và tiếng Anh. Giảng dạy Toán bằng tiếng Anh, giải thích các khái niệm và hướng dẫn học sinh giải bài tập bằng tiếng Anh. Chủ động chuẩn bị tài liệu phù hợp, thiết kế bài tập, theo dõi tiến độ học tập và điều chỉnh phương pháp giảng dạy theo nhu cầu của học sinh.'
+    }
+  }
+},
 
   interests: {
     title: 'Định hướng nghề nghiệp',

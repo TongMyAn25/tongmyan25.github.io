@@ -106,14 +106,14 @@ export const en = {
   },
 
   experience: {
-    title: 'Experience',
-    items: {
-      tutoring: {
-        role: 'Private Tutor',
-        text: 'Provided private tutoring in English and Mathematics, including teaching Mathematics in English. Helped students understand mathematical concepts and subject-specific vocabulary.',
-      },
-    },
-  },
+  title: 'Experience',
+  items: {
+    tutoring: {
+      role: 'English and Mathematics Tutor',
+      text: 'Provided English and Mathematics tutoring to primary and lower secondary students in both Vietnamese and English. Taught Mathematics in English, explaining concepts and guiding students through problem-solving in English. Prepared tailored learning materials, designed exercises, monitored student progress, and adapted teaching methods to students’ needs.'
+    }
+  }
+},
 
   interests: {
     title: 'Career interests',
